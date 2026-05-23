@@ -1,0 +1,7 @@
+**/target/
+**/node_modules/
+**/Cargo.lock
+**/bin/
+**/*.class
+**/META-INF/
+IPC1-C_2025.sln
